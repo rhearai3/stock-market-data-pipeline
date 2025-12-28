@@ -1,0 +1,1 @@
+DROP MATERIALIZED VIEW IF EXISTS strike_analytics_5m
